@@ -5,7 +5,7 @@ import { MongooseBaseModel } from 'src/database/mongoose/mongoose-base-schema';
 @Schema()
 export class Equivalence {
   @Prop({ type: SchemaTypes.ObjectId })
-  unitId: string;
+  unitCode: string;
 
   @Prop({ type: SchemaTypes.Decimal128 })
   factor: number;
